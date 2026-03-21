@@ -4,3 +4,15 @@
     padding: 20px;
     border-radius: 20px;
 }
+
+.btn {
+    padding: 10px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    margin: 10px;
+}
+
+.country-visited {
+    background-color: aquamarine;
+}
