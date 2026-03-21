@@ -1,0 +1,13 @@
+import React from 'react';
+import './country.css';
+const Country = ({ country }) => {
+    return (
+        <div className='Country'>
+            <img src={country.flags.flags.png} alt={country.flags.flags.alt} />
+            <h2>Name: {country.name.common}</h2>
+            <p>Population: {country.population.population}</p>
+        </div>
+    );
+};
+
+export default Country;
